@@ -1,0 +1,4 @@
+Welcome to the Wheel Of {any word}! I'm your host, {first and last name}. Today's contestants are Bob, Patrick, and Pearl. 
+Bob is a {occupation} at Walmart who wants to win the money so he can feed his {noun plural}. Next up is Patrick, the {adjective} 
+farmer that everbody loves. He's just here for a good time. Finally it's Pearl, the {noun}. She's our lucky contestant number {number}. 
+That means she gets to start with {number} points, how lucky! Get your {food} and strap into your {thing you sit on} folks!

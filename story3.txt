@@ -1,0 +1,5 @@
+Step 1: Set your oven to {number} degrees Celcius
+Step 2: {verb} your {noun} till crisp
+Step 3: Leave the pot {verb ending in -ing} for 2 {plural unit of measurement}
+Step 4: Make it {adjective}
+Step 5: Serve to your {plural noun}
